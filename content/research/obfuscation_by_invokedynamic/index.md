@@ -7,7 +7,7 @@ tags: ['software obfuscation', 'java', 'invokedynamic']
 
 ## 🗣 Overview
 
-This paper proposes an obfuscation method against illegal analysis.
+This paper proposes an obfuscation method that hinders unauthorized reverse engineering.
 The proposed method tries to build a fake call flow graph from debugging tools.
 The call flow graph represents relations among methods and helps understanding of a program.
 The fake call flow graph leads misunderstanding of the program.

@@ -7,7 +7,7 @@ tags: ['software obfuscation','java', 'method folding']
 
 ## 🗣 Overview
 
-To improve tamper resistance of programs against illegal modification, this paper proposes *instruction folding* applicable to Java platform.
+To improve the tamper resistance of programs, this paper proposes *instruction folding* applicable to Java platform.
 
 In the proposed method, at first, similar methods are selected in a Java program.
 Next, these methods are merged into one method and diffs among these methods are stored in the program.
