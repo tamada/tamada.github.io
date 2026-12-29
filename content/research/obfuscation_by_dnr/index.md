@@ -7,7 +7,7 @@ tags: ['software obfuscation','object oriented programming', 'java', 'dynamic na
 
 ## 🗣 Overview
 
-Name obfuscation is a software protection technique, which renames identifiers in a given program, to protect the program from illegal cracking.
+Name obfuscation is a software protection technique, which renames identifiers in a given program, to protect the program from cracking.
 The conventional methods replace names appearing in the declaration part with the meaningless ones. 
 Therefore, the methods cannot be used to obfuscate names declared in system libraries, since changing such system-defined names significantly deteriorates the program portability.
 
